@@ -21,3 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Cent"
 include(":app")
+include(":core")
+include(":feature")
