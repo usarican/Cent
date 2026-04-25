@@ -23,3 +23,4 @@ rootProject.name = "Cent"
 include(":app")
 include(":core")
 include(":feature")
+include(":core:network")
