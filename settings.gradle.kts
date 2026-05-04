@@ -21,6 +21,14 @@ dependencyResolutionManagement {
 
 rootProject.name = "Cent"
 include(":app")
-include(":core")
 include(":feature")
 include(":core:network")
+include(":core:navigation")
+include(":feature:markets:api")
+include(":feature:markets:impl")
+include(":feature:trending:api")
+include(":feature:trending:impl")
+include(":feature:watchlist:api")
+include(":feature:watchlist:impl")
+include(":feature:settings:api")
+include(":feature:settings:impl")
